@@ -6,6 +6,6 @@ const port = 3001
 server.use(middleware)
 server.use(router)
 server.listen(port,()=>{
-    console.log('json derver listening')
+    console.log('json derver listening',port)
     
 })
